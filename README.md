@@ -329,6 +329,7 @@ This collection includes:
 
 ### Tools
 - [Startup Financing Calculator](https://www.startupfinancingcalculator.com/)
+- [Where to send a pitch deck](https://creditable.vc/where-to-send-a-pitch-deck) - Compare investor submission forms, deck formats and pitch requirements.
 
 ### Angel Directories
 - [First Round Capital](https://firstround.com/)
