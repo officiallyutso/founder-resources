@@ -769,6 +769,7 @@ This collection includes:
 - [Aytm](https://www.aytm.com/)
 - [Similar Web](https://www.similarweb.com/)
 - [Compass](https://www.compass.com/)
+- [Verified Paid Micro-SaaS sample](https://github.com/WooodHead/verified-paid-micro-saas-2026) - Free CSV and JSON with 30 examples and links to their pricing pages.
 
 ### Tech Stack
 - [The Ultimate SaaS Tech Stack Database](https://www.theimpossiblequiz.com/)
