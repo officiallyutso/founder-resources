@@ -775,6 +775,7 @@ This collection includes:
 
 ### MVP Tools
 - [An MVP is Not a Cheaper Product - Steve Blank](https://www.steveblank.com/)
+- [MVP Cost Calculator](https://aidevplanner.com/mvp-cost-calculator) - Free calculator that estimates SaaS MVP build cost and timeline from eight questions; no signup required.
 
 ---
 
