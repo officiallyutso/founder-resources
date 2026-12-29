@@ -329,6 +329,7 @@ This collection includes:
 
 ### Tools
 - [Startup Financing Calculator](https://www.startupfinancingcalculator.com/)
+- [Who Will Fund](https://whowillfund.me/funding/startup-grants) - Search startup grants by country, stage and sector, with funding amounts and links to apply.
 
 ### Angel Directories
 - [First Round Capital](https://firstround.com/)
